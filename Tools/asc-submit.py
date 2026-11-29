@@ -97,13 +97,18 @@ def main():
         sid = asc.request("POST", "/v1/reviewSubmissions", {"data": {
             "type": "reviewSubmissions", "attributes": {"platform": "IOS"},
             "relationships": {"app": ref("apps", app)}}})["data"]["id"]
-    existing = first(asc.get_all(f"/v1/reviewSubmissions/{sid}/items", params={"limit": 20}))
-    if not existing:
+    # A draft started on the web (subscription group, subscriptions, purchase) already holds items, so
+    # "is it empty" says nothing about the version: just add it, and treat "already in" as fine.
+    try:
         asc.request("POST", "/v1/reviewSubmissionItems", {"data": {
             "type": "reviewSubmissionItems",
             "relationships": {"reviewSubmission": ref("reviewSubmissions", sid),
                               "appStoreVersion": ref("appStoreVersions", vid)}}})
         print("added: version", VERSION)
+    except asc.APIError as error:
+        if "already" not in str(error).lower() and "duplicate" not in str(error).lower():
+            raise
+        print("version", VERSION, "was already in the submission")
 
     # Purchase versions that are waiting (new localisations on approved products).
     for purchase in first(asc.get_all(f"/v1/apps/{app}/inAppPurchasesV2", params={"limit": 20})):
