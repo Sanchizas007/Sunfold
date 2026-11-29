@@ -93,6 +93,19 @@ def main():
     if not key:
         problems.append("no RevenueCat key")
 
+    # AppsFlyer (1.4): the dev key must be in the package, and the Strict build is
+    # the whole point — no AdSupport and no App Tracking Transparency linked in.
+    af_key = (info.get("AFDevKey") or "").strip()
+    print(f"    AFDevKey: {'present' if af_key and not af_key.startswith('$(') else '🔴 EMPTY — installs would not be counted'}")
+    if not af_key or af_key.startswith("$("):
+        problems.append("no AppsFlyer dev key")
+    executable = app / str(info.get("CFBundleExecutable"))
+    linked = subprocess.run(["otool", "-L", str(executable)], capture_output=True, text=True).stdout
+    banned = [name for name in ("AdSupport", "AppTrackingTransparency") if name in linked]
+    print(f"    AdSupport / AppTrackingTransparency linked: {', '.join(banned) if banned else 'neither ✅'}")
+    if banned:
+        problems.append("tracking frameworks linked: " + ", ".join(banned))
+
     languages = sorted(path.stem for path in app.glob("*.lproj"))
     print(f"    localisations: {len(languages)} — {', '.join(languages)}")
     if len(languages) < 15:
@@ -108,8 +121,9 @@ def main():
 
     manifests = list(app.rglob("PrivacyInfo.xcprivacy"))
     print(f"    privacy manifests: {len(manifests)}")
-    if not manifests:
-        problems.append("no privacy manifest")
+    if len(manifests) < 3:
+        # the app's own, RevenueCat's and AppsFlyer's — fewer means an SDK went missing
+        problems.append(f"only {len(manifests)} privacy manifests")
 
     if problems:
         sys.exit("package is not fit for the App Store: " + "; ".join(problems))

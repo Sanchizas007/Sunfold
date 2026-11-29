@@ -3,16 +3,20 @@
 <plist version="1.0">
 <dict>
 	<!--
-	  Sunfold itself collects nothing: no account, no usage analytics, no advertising,
-	  no server. Fasts, weight and notes stay on the phone.
+	  What Sunfold keeps about a person: nothing. No account, no advertising, no server of its own.
+	  Fasts, weight and notes stay on the phone and are never sent anywhere.
 
-	  The one third party in the binary is the RevenueCat SDK. It records purchases
-	  against a randomly generated app user ID (purchase history) and, once per
-	  install, forwards Apple's AdServices token so RevenueCat can say which Apple
-	  Ads campaign brought the person (advertising data). Neither is linked to the
-	  person and neither is used for tracking: no advertising identifier is read and
-	  there is no App Tracking Transparency prompt. The two entries below say the
-	  same thing as the App Privacy answers and the privacy policy.
+	  Two third parties are in the binary, both for one purpose: seeing which of our own ads lead to
+	  installs and purchases.
+	  RevenueCat watches the person's own Sunfold Pro purchase (purchase history under an anonymous
+	  app user ID) and, once per install, passes on Apple's AdServices token (advertising data).
+	  AppsFlyer (the Strict build: no AdSupport, no App Tracking Transparency) counts installs and
+	  app opens under a random install identifier (device ID, product interaction) and receives the
+	  purchase that RevenueCat forwards from its own server.
+	  Apple treats data tied to a persistent identifier as linked unless it is de-identified, so
+	  every entry says linked, and none is used for tracking: no IDFA, no prompt, nothing combined
+	  with other companies' apps or websites. These entries say the same as the App Privacy
+	  answers, the privacy policy and the review notes.
 	-->
 
 	<key>NSPrivacyTracking</key>
@@ -27,7 +31,7 @@
 			<key>NSPrivacyCollectedDataType</key>
 			<string>NSPrivacyCollectedDataTypePurchaseHistory</string>
 			<key>NSPrivacyCollectedDataTypeLinked</key>
-			<false/>
+			<true/>
 			<key>NSPrivacyCollectedDataTypeTracking</key>
 			<false/>
 			<key>NSPrivacyCollectedDataTypePurposes</key>
@@ -40,7 +44,31 @@
 			<key>NSPrivacyCollectedDataType</key>
 			<string>NSPrivacyCollectedDataTypeAdvertisingData</string>
 			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
 			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeDeviceID</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeProductInteraction</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<true/>
 			<key>NSPrivacyCollectedDataTypeTracking</key>
 			<false/>
 			<key>NSPrivacyCollectedDataTypePurposes</key>

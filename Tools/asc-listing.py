@@ -27,7 +27,7 @@ import asc  # noqa: E402
 from listing import LISTING, check  # noqa: E402
 
 BUNDLE_ID = "app.sunfold"
-VERSION = "1.3"
+VERSION = "1.4"
 COPYRIGHT = "2026 Olexandr Zhovnir"
 SITE = "https://sanchizas007.github.io/Sunfold"
 
@@ -82,12 +82,17 @@ def editable_version(app):
         if version["attributes"].get("versionString") == VERSION:
             state = version["attributes"].get("appStoreState")
             log(f"version {VERSION}: exists, {state}")
+            if version["attributes"].get("releaseType") != "AFTER_APPROVAL":
+                asc.request("PATCH", f"/v1/appStoreVersions/{version['id']}", {"data": {
+                    "type": "appStoreVersions", "id": version["id"],
+                    "attributes": {"releaseType": "AFTER_APPROVAL"}}})
+                log("  release type set to AFTER_APPROVAL")
             return version["id"]
     log(f"version {VERSION}: creating")
     created = asc.request("POST", "/v1/appStoreVersions", {"data": {
         "type": "appStoreVersions",
         "attributes": {"platform": "IOS", "versionString": VERSION, "copyright": COPYRIGHT,
-                       "releaseType": "MANUAL"},
+                       "releaseType": "AFTER_APPROVAL"},
         "relationships": {"app": ref("apps", app)}}})
     return created["data"]["id"]
 
@@ -103,6 +108,23 @@ def editable_app_info(app):
         if info["attributes"].get("appStoreState") != "READY_FOR_SALE":
             return info["id"]
     sys.exit("No editable app info — create the version first.")
+
+
+def answer_age(info):
+    """The two age-rating questions Apple added on 20 Nov 2026 (shared location, dating): both "no".
+
+    They are required from 15 Jan 2027 and for any new submission that touches the age rating section.
+    """
+    declaration = asc.request("GET", f"/v1/appInfos/{info}/ageRatingDeclaration")["data"]
+    attributes = declaration["attributes"]
+    wanted = {"datingAndRelationships": False, "sharedLocation": False}
+    missing = {key: value for key, value in wanted.items() if attributes.get(key) is None}
+    if not missing:
+        log("age rating: dating / shared location already answered")
+        return
+    asc.request("PATCH", f"/v1/ageRatingDeclarations/{declaration['id']}", {"data": {
+        "type": "ageRatingDeclarations", "id": declaration["id"], "attributes": missing}})
+    log(f"age rating: answered {', '.join(missing)} = no")
 
 
 def set_names(info):
@@ -226,6 +248,7 @@ def main():
     version = editable_version(app)
     info = editable_app_info(app)
 
+    answer_age(info)
     log("names and subtitles:")
     set_names(info)
     log("version texts:")

@@ -23,6 +23,7 @@ import html
 import importlib.util
 import json
 import os
+import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -225,6 +226,15 @@ def page(language, slug, title, body_html, description, extra_head=""):
     <meta property="og:description" content="{html.escape(description)}">
     <meta property="og:url" content="{canonical}">
     <meta property="og:locale" content="{language.replace('-', '_')}">
+    <meta property="og:image" content="{ORIGIN}{BASE}/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{html.escape(title)}">
+    <meta name="twitter:description" content="{html.escape(description)}">
+    <meta name="twitter:image" content="{ORIGIN}{BASE}/og.png">
+    <link rel="apple-touch-icon" href="{ORIGIN}{BASE}/icon.png">
+    <link rel="icon" href="{ORIGIN}{BASE}/icon.png">
     {extra_head}
     <style>{STYLE}</style>
   </head>
@@ -308,6 +318,7 @@ def build():
             "description": listing["promotionalText"],
             "inLanguage": language,
             "url": url(language, ""),
+            "image": f"{ORIGIN}{BASE}/og.png",
             "downloadUrl": APP_STORE_URL,
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         }, ensure_ascii=False)
@@ -359,6 +370,11 @@ def build():
         written.append(write(f"{base}support/index.html", page(
             language, "support/", f'{site("site.support.heading", language)} — Sunfold',
             body, site("site.support.lede", language))))
+
+    # Preview image and icon for link cards, the touch icon and the structured data.
+    for name in ("og.png", "icon.png"):
+        shutil.copyfile(os.path.join(ROOT, "Design", "site", name), os.path.join(ROOT, "site", name))
+        written.append(name)
 
     # robots + sitemap
     written.append(write(

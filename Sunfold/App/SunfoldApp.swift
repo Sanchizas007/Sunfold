@@ -110,6 +110,9 @@ struct RootView: View {
             showingIntroPaywall = true
         }
         .task {
+            // After RevenueCat is configured (the entitlements did that), so the
+            // AppsFlyer ID can be handed to it at once.
+            AppsFlyerService.start()
             await entitlements.refresh()
             fasting.downgradeProtocolIfAccessLapsed(hasFullAccess: entitlements.hasFullAccess)
             await NotificationService.shared.refreshStatus()
@@ -125,6 +128,7 @@ struct RootView: View {
         }
         .onChange(of: scenePhase) { _, phase in
             guard phase == .active else { return }
+            AppsFlyerService.start()
             // Everything that can go stale while the app is away: the fast may
             // have passed its goal, the access period may have lapsed, and a
             // purchase may have been made on another device.

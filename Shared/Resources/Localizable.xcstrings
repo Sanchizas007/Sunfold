@@ -14449,91 +14449,91 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Once per install, the app passes an anonymous attribution token from Apple’s AdServices framework to RevenueCat. It tells us whether the install came from an Apple Ads campaign, and which one — nothing else. The token holds no personal information, is not linked to you, and is never used to follow you across other companies’ apps or websites. No advertising identifier is read, and Sunfold never shows an App Tracking Transparency prompt."
+            "value": "To see whether the ads we run lead to installs and purchases, two services are built in. Once per install, the app passes an anonymous attribution token from Apple’s AdServices framework to RevenueCat; it tells us whether the install came from an Apple Ads campaign, and which one. AppsFlyer (the version without advertising-identifier code) counts installs and app opens under a random install identifier, and receives the purchase that RevenueCat forwards from its own server. None of this holds your name, your email or anything you record, and none of it is used to follow you across other companies’ apps or websites. No advertising identifier is read, and Sunfold never shows an App Tracking Transparency prompt."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Einmal pro Installation gibt die App ein anonymes Zuordnungstoken aus Apples AdServices-Framework an RevenueCat weiter. Es verrät uns, ob die Installation von einer Apple-Ads-Kampagne kam und von welcher — sonst nichts. Das Token enthält keine persönlichen Daten, ist nicht mit dir verknüpft und wird nie genutzt, um dich über Apps oder Websites anderer Unternehmen hinweg zu verfolgen. Es wird keine Werbe-ID gelesen, und Sunfold zeigt nie eine Abfrage zur App-Tracking-Transparenz."
+            "value": "Damit wir sehen, ob unsere Werbung zu Installationen und Käufen führt, sind zwei Dienste eingebaut. Einmal pro Installation gibt die App ein anonymes Zuordnungstoken aus Apples AdServices-Framework an RevenueCat weiter; es verrät uns, ob die Installation von einer Apple-Ads-Kampagne kam und von welcher. AppsFlyer (die Variante ohne Code für die Werbe-ID) zählt Installationen und App-Starts unter einer zufälligen Installationskennung und erhält den Kauf, den RevenueCat von seinem eigenen Server aus weiterleitet. Nichts davon enthält deinen Namen, deine E-Mail-Adresse oder etwas von dem, was du erfasst, und nichts wird genutzt, um dich über Apps oder Websites anderer Unternehmen hinweg zu verfolgen. Es wird keine Werbe-ID gelesen, und Sunfold zeigt nie eine Abfrage zur App-Tracking-Transparenz."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une fois par installation, l’app transmet à RevenueCat un jeton d’attribution anonyme fourni par le framework AdServices d’Apple. Il indique si l’installation provient d’une campagne Apple Ads, et laquelle — rien d’autre. Ce jeton ne contient aucune information personnelle, n’est pas lié à vous et n’est jamais utilisé pour vous suivre dans les apps ou sites d’autres entreprises. Aucun identifiant publicitaire n’est lu, et Sunfold n’affiche jamais la demande de transparence du suivi des apps."
+            "value": "Pour voir si les publicités que nous diffusons mènent à des installations et à des achats, deux services sont intégrés. Une fois par installation, l’app transmet à RevenueCat un jeton d’attribution anonyme fourni par le framework AdServices d’Apple ; il indique si l’installation provient d’une campagne Apple Ads, et laquelle. AppsFlyer (la version sans code pour l’identifiant publicitaire) compte les installations et les ouvertures de l’app sous un identifiant d’installation aléatoire, et reçoit l’achat que RevenueCat transmet depuis son propre serveur. Rien de tout cela ne contient votre nom, votre adresse e-mail ni rien de ce que vous enregistrez, et rien n’est utilisé pour vous suivre dans les apps ou sites d’autres entreprises. Aucun identifiant publicitaire n’est lu, et Sunfold n’affiche jamais la demande de transparence du suivi des apps."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una vez por instalación, la app pasa a RevenueCat un token de atribución anónimo del framework AdServices de Apple. Nos dice si la instalación vino de una campaña de Apple Ads y de cuál, y nada más. El token no contiene información personal, no está vinculado a ti y nunca se usa para seguirte en apps o sitios web de otras empresas. No se lee ningún identificador publicitario y Sunfold nunca muestra el aviso de transparencia de seguimiento de apps."
+            "value": "Para saber si los anuncios que publicamos llevan a instalaciones y compras, la app integra dos servicios. Una vez por instalación, la app pasa a RevenueCat un token de atribución anónimo del framework AdServices de Apple; nos dice si la instalación vino de una campaña de Apple Ads y de cuál. AppsFlyer (la versión sin código para el identificador publicitario) cuenta instalaciones y aperturas de la app con un identificador de instalación aleatorio, y recibe la compra que RevenueCat reenvía desde su propio servidor. Nada de esto contiene tu nombre, tu correo ni nada de lo que registras, y nada se usa para seguirte en apps o sitios web de otras empresas. No se lee ningún identificador publicitario y Sunfold nunca muestra el aviso de transparencia de seguimiento de apps."
           }
         },
         "es-ES": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una vez por instalación, la app pasa a RevenueCat un token de atribución anónimo del framework AdServices de Apple. Nos indica si la instalación procede de una campaña de Apple Ads y de cuál, y nada más. El token no contiene información personal, no está vinculado a ti y nunca se usa para seguirte por apps o sitios web de otras empresas. No se lee ningún identificador publicitario y Sunfold nunca muestra el aviso de transparencia de seguimiento de apps."
+            "value": "Para saber si los anuncios que ponemos llevan a instalaciones y compras, la app integra dos servicios. Una vez por instalación, la app pasa a RevenueCat un token de atribución anónimo del framework AdServices de Apple; nos indica si la instalación procede de una campaña de Apple Ads y de cuál. AppsFlyer (la versión sin código para el identificador publicitario) cuenta instalaciones y aperturas de la app con un identificador de instalación aleatorio, y recibe la compra que RevenueCat reenvía desde su propio servidor. Nada de esto contiene tu nombre, tu correo ni nada de lo que registras, y nada se usa para seguirte por apps o sitios web de otras empresas. No se lee ningún identificador publicitario y Sunfold nunca muestra el aviso de transparencia de seguimiento de apps."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma vez por instalação, o app repassa ao RevenueCat um token de atribuição anônimo do framework AdServices da Apple. Ele nos diz se a instalação veio de uma campanha do Apple Ads e de qual — nada além disso. O token não contém informações pessoais, não está vinculado a você e nunca é usado para te seguir em apps ou sites de outras empresas. Nenhum identificador de publicidade é lido, e o Sunfold nunca exibe o aviso de transparência de rastreamento de apps."
+            "value": "Para ver se os anúncios que veiculamos levam a instalações e compras, há dois serviços integrados. Uma vez por instalação, o app repassa ao RevenueCat um token de atribuição anônimo do framework AdServices da Apple; ele nos diz se a instalação veio de uma campanha do Apple Ads e de qual. O AppsFlyer (a versão sem código para o identificador de publicidade) conta instalações e aberturas do app com um identificador de instalação aleatório e recebe a compra que o RevenueCat encaminha do próprio servidor. Nada disso contém seu nome, seu e-mail ou algo do que você registra, e nada é usado para te seguir em apps ou sites de outras empresas. Nenhum identificador de publicidade é lido, e o Sunfold nunca exibe o aviso de transparência de rastreamento de apps."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una volta per installazione, l’app passa a RevenueCat un token di attribuzione anonimo del framework AdServices di Apple. Ci dice se l’installazione arriva da una campagna Apple Ads e da quale, nient’altro. Il token non contiene informazioni personali, non è collegato a te e non viene mai usato per seguirti tra app o siti di altre aziende. Nessun identificatore pubblicitario viene letto e Sunfold non mostra mai la richiesta di trasparenza del tracciamento delle app."
+            "value": "Per vedere se gli annunci che pubblichiamo portano a installazioni e acquisti, sono integrati due servizi. Una volta per installazione, l’app passa a RevenueCat un token di attribuzione anonimo del framework AdServices di Apple; ci dice se l’installazione arriva da una campagna Apple Ads e da quale. AppsFlyer (la versione senza codice per l’identificatore pubblicitario) conta installazioni e aperture dell’app con un identificatore di installazione casuale e riceve l’acquisto che RevenueCat inoltra dal proprio server. Nulla di tutto questo contiene il tuo nome, la tua e-mail o qualcosa di ciò che registri, e nulla viene usato per seguirti tra app o siti di altre aziende. Nessun identificatore pubblicitario viene letto e Sunfold non mostra mai la richiesta di trasparenza del tracciamento delle app."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eén keer per installatie geeft de app een anoniem attributietoken uit Apples AdServices-framework door aan RevenueCat. Het vertelt ons of de installatie uit een Apple Ads-campagne kwam en uit welke — verder niets. Het token bevat geen persoonlijke gegevens, is niet aan jou gekoppeld en wordt nooit gebruikt om je te volgen in apps of op websites van andere bedrijven. Er wordt geen advertentie-ID gelezen en Sunfold toont nooit de vraag over app-tracking."
+            "value": "Om te zien of onze advertenties leiden tot installaties en aankopen, zijn twee diensten ingebouwd. Eén keer per installatie geeft de app een anoniem attributietoken uit Apples AdServices-framework door aan RevenueCat; het vertelt ons of de installatie uit een Apple Ads-campagne kwam en uit welke. AppsFlyer (de versie zonder code voor het advertentie-ID) telt installaties en app-starts onder een willekeurige installatiecode en ontvangt de aankoop die RevenueCat vanaf zijn eigen server doorstuurt. Niets hiervan bevat je naam, je e-mailadres of iets van wat je vastlegt, en niets wordt gebruikt om je te volgen in apps of op websites van andere bedrijven. Er wordt geen advertentie-ID gelezen en Sunfold toont nooit de vraag over app-tracking."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raz na instalację aplikacja przekazuje do RevenueCat anonimowy token atrybucji z frameworka Apple AdServices. Mówi on tylko tyle, czy instalacja pochodzi z kampanii Apple Ads i z której. Token nie zawiera danych osobowych, nie jest z tobą powiązany i nigdy nie służy do śledzenia cię w aplikacjach ani na stronach innych firm. Identyfikator reklamowy nie jest odczytywany, a Sunfold nigdy nie wyświetla prośby o przejrzystość śledzenia aplikacji."
+            "value": "Aby widzieć, czy reklamy, które prowadzimy, przekładają się na instalacje i zakupy, wbudowano dwie usługi. Raz na instalację aplikacja przekazuje do RevenueCat anonimowy token atrybucji z frameworka Apple AdServices; mówi on, czy instalacja pochodzi z kampanii Apple Ads i z której. AppsFlyer (wersja bez kodu dla identyfikatora reklamowego) zlicza instalacje i uruchomienia aplikacji pod losowym identyfikatorem instalacji oraz otrzymuje zakup, który RevenueCat przekazuje z własnego serwera. Nic z tego nie zawiera twojego imienia, adresu e-mail ani niczego, co zapisujesz, i nic nie służy do śledzenia cię w aplikacjach ani na stronach innych firm. Identyfikator reklamowy nie jest odczytywany, a Sunfold nigdy nie wyświetla prośby o przejrzystość śledzenia aplikacji."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "インストールごとに一度だけ、AppleのAdServicesフレームワークが発行する匿名のアトリビューショントークンを、アプリがRevenueCatに渡します。わかるのは、そのインストールがApple広告のキャンペーン経由かどうか、そしてどのキャンペーンかということだけです。トークンに個人情報は含まれず、あなたに紐づけられることも、他社のアプリやウェブサイトをまたいで追跡するために使われることもありません。広告用識別子は読み取らず、Sunfoldが「Appのトラッキングの透明性」の確認画面を表示することもありません。"
+            "value": "出している広告がインストールや購入につながっているかを知るために、2つのサービスを組み込んでいます。インストールごとに一度だけ、AppleのAdServicesフレームワークが発行する匿名のアトリビューショントークンを、アプリがRevenueCatに渡します。そのインストールがApple広告のキャンペーン経由かどうか、そしてどのキャンペーンかがわかります。AppsFlyer（広告用識別子のコードを含まない版）は、ランダムなインストール識別子のもとでインストールとアプリの起動回数を数え、RevenueCatが自社のサーバーから転送する購入情報を受け取ります。これらにあなたの名前やメールアドレス、記録した内容は含まれず、他社のアプリやウェブサイトをまたいで追跡するために使われることもありません。広告用識別子は読み取らず、Sunfoldが「Appのトラッキングの透明性」の確認画面を表示することもありません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "설치할 때마다 한 번, 앱은 Apple AdServices 프레임워크의 익명 어트리뷰션 토큰을 RevenueCat에 전달합니다. 이 토큰으로 알 수 있는 것은 설치가 Apple Ads 캠페인에서 왔는지, 그리고 어느 캠페인인지뿐입니다. 토큰에는 개인 정보가 없고 사용자와 연결되지 않으며, 다른 회사의 앱이나 웹사이트를 넘나들며 추적하는 데 쓰이지도 않습니다. 광고 식별자는 읽지 않으며, Sunfold는 앱 추적 투명성 요청 창을 띄우지 않습니다."
+            "value": "게재하는 광고가 설치와 구매로 이어지는지 확인하기 위해 두 가지 서비스가 들어 있습니다. 설치할 때마다 한 번, 앱은 Apple AdServices 프레임워크의 익명 어트리뷰션 토큰을 RevenueCat에 전달합니다. 이 토큰으로 설치가 Apple Ads 캠페인에서 왔는지, 어느 캠페인인지 알 수 있습니다. AppsFlyer(광고 식별자 코드가 없는 버전)는 무작위 설치 식별자로 설치와 앱 실행 횟수를 세고, RevenueCat이 자체 서버에서 전달하는 구매 정보를 받습니다. 이 중 어느 것에도 이름이나 이메일, 기록한 내용은 들어 있지 않으며, 다른 회사의 앱이나 웹사이트를 넘나들며 추적하는 데 쓰이지도 않습니다. 광고 식별자는 읽지 않으며, Sunfold는 앱 추적 투명성 요청 창을 띄우지 않습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Один раз за установку приложение передаёт в RevenueCat анонимный токен атрибуции из фреймворка Apple AdServices. Он показывает, пришла ли установка из кампании Apple Ads и из какой, и больше ничего. В токене нет личных данных, он не связан с вами и никогда не используется, чтобы следить за вами в приложениях и на сайтах других компаний. Рекламный идентификатор не читается, а Sunfold никогда не показывает запрос о прозрачности отслеживания приложений."
+            "value": "Чтобы видеть, приводит ли наша реклама к установкам и покупкам, встроены два сервиса. Один раз за установку приложение передаёт в RevenueCat анонимный токен атрибуции из фреймворка Apple AdServices; он показывает, пришла ли установка из кампании Apple Ads и из какой. AppsFlyer (версия без кода для рекламного идентификатора) считает установки и открытия приложения под случайным идентификатором установки и получает покупку, которую RevenueCat пересылает со своего сервера. Ничего из этого не содержит вашего имени, почты или чего-либо из записанного вами, и ничто не используется, чтобы следить за вами в приложениях и на сайтах других компаний. Рекламный идентификатор не читается, а Sunfold никогда не показывает запрос о прозрачности отслеживания приложений."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Один раз за встановлення застосунок передає до RevenueCat анонімний токен атрибуції з фреймворку Apple AdServices. Він показує, чи встановлення прийшло з кампанії Apple Ads і з якої, і більше нічого. У токені немає особистих даних, він не пов’язаний із вами й ніколи не використовується, щоб стежити за вами в застосунках і на сайтах інших компаній. Рекламний ідентифікатор не читається, а Sunfold ніколи не показує запит про прозорість відстеження застосунків."
+            "value": "Щоб бачити, чи наша реклама призводить до встановлень і покупок, вбудовано два сервіси. Один раз за встановлення застосунок передає до RevenueCat анонімний токен атрибуції з фреймворку Apple AdServices; він показує, чи встановлення прийшло з кампанії Apple Ads і з якої. AppsFlyer (версія без коду для рекламного ідентифікатора) рахує встановлення й відкриття застосунку під випадковим ідентифікатором встановлення та отримує покупку, яку RevenueCat пересилає зі свого сервера. Нічого з цього не містить вашого імені, пошти чи будь-чого із записаного вами, і ніщо не використовується, щоб стежити за вами в застосунках і на сайтах інших компаній. Рекламний ідентифікатор не читається, а Sunfold ніколи не показує запит про прозорість відстеження застосунків."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "每次安装时，App 会向 RevenueCat 传递一次来自 Apple AdServices 框架的匿名归因令牌。它只能告诉我们这次安装是否来自 Apple Ads 广告活动，以及是哪一个，除此之外别无其他。令牌不含任何个人信息，不会与你关联，也绝不会被用来在其他公司的 App 或网站之间追踪你。App 不会读取广告标识符，Sunfold 也从不显示「App 跟踪透明度」提示。"
+            "value": "为了了解我们投放的广告是否带来安装和购买，App 内置了两项服务。每次安装时，App 会向 RevenueCat 传递一次来自 Apple AdServices 框架的匿名归因令牌，它能告诉我们这次安装是否来自 Apple Ads 广告活动，以及是哪一个。AppsFlyer（不含广告标识符代码的版本）以随机的安装标识符统计安装和 App 打开次数，并接收 RevenueCat 从其自己的服务器转发的购买信息。这些都不包含你的姓名、电子邮件或你记录的任何内容，也绝不会被用来在其他公司的 App 或网站之间追踪你。App 不会读取广告标识符，Sunfold 也从不显示「App 跟踪透明度」提示。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "每次安裝時，App 會向 RevenueCat 傳遞一次來自 Apple AdServices 框架的匿名歸因憑證。它只能告訴我們這次安裝是否來自 Apple Ads 廣告活動，以及是哪一個，除此之外別無其他。憑證不含任何個人資訊，不會與你連結，也絕不會被用來在其他公司的 App 或網站之間追蹤你。App 不會讀取廣告識別碼，Sunfold 也從不顯示「App 追蹤透明度」提示。"
+            "value": "為了了解我們投放的廣告是否帶來安裝和購買，App 內建了兩項服務。每次安裝時，App 會向 RevenueCat 傳遞一次來自 Apple AdServices 框架的匿名歸因憑證，它能告訴我們這次安裝是否來自 Apple Ads 廣告活動，以及是哪一個。AppsFlyer（不含廣告識別碼程式碼的版本）以隨機的安裝識別碼統計安裝和 App 開啟次數，並接收 RevenueCat 從其自己的伺服器轉發的購買資訊。這些都不包含你的姓名、電子郵件或你記錄的任何內容，也絕不會被用來在其他公司的 App 或網站之間追蹤你。App 不會讀取廣告識別碼，Sunfold 也從不顯示「App 追蹤透明度」提示。"
           }
         }
       }
@@ -14544,91 +14544,91 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Ads attribution"
+            "value": "Counting installs"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple-Ads-Zuordnung"
+            "value": "Installationen zählen"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribution Apple Ads"
+            "value": "Comptage des installations"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atribución de Apple Ads"
+            "value": "Conteo de instalaciones"
           }
         },
         "es-ES": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atribución de Apple Ads"
+            "value": "Recuento de instalaciones"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atribuição do Apple Ads"
+            "value": "Contagem de instalações"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attribuzione Apple Ads"
+            "value": "Conteggio delle installazioni"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Ads-attributie"
+            "value": "Installaties tellen"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atrybucja Apple Ads"
+            "value": "Liczenie instalacji"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple広告のアトリビューション"
+            "value": "インストールの計測"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Ads 어트리뷰션"
+            "value": "설치 집계"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Атрибуция Apple Ads"
+            "value": "Подсчёт установок"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Атрибуція Apple Ads"
+            "value": "Підрахунок встановлень"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Ads 归因"
+            "value": "统计安装"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apple Ads 歸因"
+            "value": "統計安裝"
           }
         }
       }
@@ -15589,91 +15589,91 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold has no account, no server and no analytics. Everything you record lives on your device."
+            "value": "Sunfold has no account and no server of its own. Everything you record lives on your device."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold hat keinen Account, keinen Server und keine Analyse. Alles, was du erfasst, bleibt auf deinem Gerät."
+            "value": "Sunfold hat keinen Account und keinen eigenen Server. Alles, was du erfasst, bleibt auf deinem Gerät."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold n’a ni compte, ni serveur, ni analyse d’audience. Tout ce que vous enregistrez reste sur votre appareil."
+            "value": "Sunfold n’a ni compte ni serveur propre. Tout ce que vous enregistrez reste sur votre appareil."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold no tiene cuenta, ni servidor, ni analítica. Todo lo que registras vive en tu dispositivo."
+            "value": "Sunfold no tiene cuenta ni servidor propio. Todo lo que registras vive en tu dispositivo."
           }
         },
         "es-ES": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold no tiene cuenta, ni servidor, ni analítica. Todo lo que registras vive en tu dispositivo."
+            "value": "Sunfold no tiene cuenta ni servidor propio. Todo lo que registras vive en tu dispositivo."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Sunfold não tem conta, nem servidor, nem análise de uso. Tudo o que você registra fica no seu dispositivo."
+            "value": "O Sunfold não tem conta nem servidor próprio. Tudo o que você registra fica no seu dispositivo."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold non ha account, né server, né analisi d’uso. Tutto quello che registri vive sul tuo dispositivo."
+            "value": "Sunfold non ha account né un server proprio. Tutto quello che registri vive sul tuo dispositivo."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold heeft geen account, geen server en geen analyse. Alles wat je vastlegt blijft op je apparaat."
+            "value": "Sunfold heeft geen account en geen eigen server. Alles wat je vastlegt blijft op je apparaat."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold nie ma konta, serwera ani analityki. Wszystko, co zapisujesz, zostaje na twoim urządzeniu."
+            "value": "Sunfold nie ma konta ani własnego serwera. Wszystko, co zapisujesz, zostaje na twoim urządzeniu."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfoldにはアカウントもサーバーも解析もありません。記録したものはすべて端末の中にあります。"
+            "value": "Sunfoldには、アカウントも独自のサーバーもありません。記録したものはすべて端末の中にあります。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold에는 계정도, 서버도, 분석 도구도 없습니다. 기록하는 모든 것은 사용 중인 기기에 남습니다."
+            "value": "Sunfold에는 계정도, 자체 서버도 없습니다. 기록하는 모든 것은 사용 중인 기기에 남습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "У Sunfold нет аккаунта, сервера и аналитики. Всё, что вы записываете, живёт на вашем устройстве."
+            "value": "У Sunfold нет аккаунта и собственного сервера. Всё, что вы записываете, живёт на вашем устройстве."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "У Sunfold немає акаунта, сервера й аналітики. Усе, що ви записуєте, живе на вашому пристрої."
+            "value": "У Sunfold немає акаунта й власного сервера. Усе, що ви записуєте, живе на вашому пристрої."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold 没有账户、没有服务器、没有分析统计。你记录的一切都存在你的设备上。"
+            "value": "Sunfold 没有账户，也没有自己的服务器。你记录的一切都存在你的设备上。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold 沒有帳號、沒有伺服器、沒有分析統計。你記錄的一切都留在你的裝置上。"
+            "value": "Sunfold 沒有帳號，也沒有自己的伺服器。你記錄的一切都留在你的裝置上。"
           }
         }
       }
@@ -15684,91 +15684,91 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No account, no email address, no location, no advertising identifier, and no tracking of what you do inside the app. Nothing you record is sent anywhere, because Sunfold has no server to send it to."
+            "value": "No account, no email address, no location and no advertising identifier. Nothing you record — a fast, a weight, a note — is sent anywhere, because Sunfold has no server to send it to."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kein Konto, keine E-Mail-Adresse, kein Standort, keine Werbe-ID und kein Tracking dessen, was du in der App tust. Nichts von dem, was du erfasst, wird irgendwohin gesendet, denn Sunfold hat keinen Server, an den es gesendet werden könnte."
+            "value": "Kein Konto, keine E-Mail-Adresse, kein Standort und keine Werbe-ID. Nichts von dem, was du erfasst — ein Fasten, ein Gewicht, eine Notiz —, wird irgendwohin gesendet, denn Sunfold hat keinen Server, an den es gesendet werden könnte."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas de compte, pas d’adresse e-mail, pas de localisation, pas d’identifiant publicitaire et aucun suivi de ce que vous faites dans l’app. Rien de ce que vous enregistrez n’est envoyé où que ce soit, car Sunfold n’a aucun serveur où l’envoyer."
+            "value": "Pas de compte, pas d’adresse e-mail, pas de localisation et pas d’identifiant publicitaire. Rien de ce que vous enregistrez — un jeûne, un poids, une note — n’est envoyé où que ce soit, car Sunfold n’a aucun serveur où l’envoyer."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cuenta, sin correo electrónico, sin ubicación, sin identificador publicitario y sin rastreo de lo que haces dentro de la app. Nada de lo que registras se envía a ningún sitio, porque Sunfold no tiene servidor al que enviarlo."
+            "value": "Sin cuenta, sin correo electrónico, sin ubicación y sin identificador publicitario. Nada de lo que registras —un ayuno, un peso, una nota— se envía a ningún sitio, porque Sunfold no tiene servidor al que enviarlo."
           }
         },
         "es-ES": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cuenta, sin correo electrónico, sin ubicación, sin identificador publicitario y sin seguimiento de lo que haces dentro de la app. Nada de lo que registras se envía a ningún sitio, porque Sunfold no tiene servidor al que enviarlo."
+            "value": "Sin cuenta, sin correo electrónico, sin ubicación y sin identificador publicitario. Nada de lo que registras —un ayuno, un peso, una nota— se envía a ningún sitio, porque Sunfold no tiene servidor al que enviarlo."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem conta, sem e-mail, sem localização, sem identificador de publicidade e sem rastreamento do que você faz dentro do app. Nada do que você registra é enviado a lugar nenhum, porque o Sunfold não tem servidor para onde enviar."
+            "value": "Sem conta, sem e-mail, sem localização e sem identificador de publicidade. Nada do que você registra — um jejum, um peso, uma nota — é enviado a lugar nenhum, porque o Sunfold não tem servidor para onde enviar."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun account, nessun indirizzo e-mail, nessuna posizione, nessun identificatore pubblicitario e nessun tracciamento di ciò che fai dentro l’app. Nulla di ciò che registri viene inviato da qualche parte, perché Sunfold non ha un server a cui inviarlo."
+            "value": "Nessun account, nessun indirizzo e-mail, nessuna posizione e nessun identificatore pubblicitario. Nulla di ciò che registri — un digiuno, un peso, una nota — viene inviato da qualche parte, perché Sunfold non ha un server a cui inviarlo."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geen account, geen e-mailadres, geen locatie, geen advertentie-ID en geen volgen van wat je in de app doet. Niets van wat je vastlegt wordt ergens naartoe gestuurd, want Sunfold heeft geen server om het naartoe te sturen."
+            "value": "Geen account, geen e-mailadres, geen locatie en geen advertentie-ID. Niets van wat je vastlegt — een vastenperiode, een gewicht, een notitie — wordt ergens naartoe gestuurd, want Sunfold heeft geen server om het naartoe te sturen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnego konta, adresu e-mail, lokalizacji, identyfikatora reklamowego ani śledzenia tego, co robisz w aplikacji. Nic z tego, co zapisujesz, nigdzie nie trafia, bo Sunfold nie ma serwera, na który mógłby to wysłać."
+            "value": "Żadnego konta, adresu e-mail, lokalizacji ani identyfikatora reklamowego. Nic z tego, co zapisujesz — post, waga, notatka — nigdzie nie trafia, bo Sunfold nie ma serwera, na który mógłby to wysłać."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アカウントも、メールアドレスも、位置情報も、広告用識別子もありません。アプリの中での行動を追跡することもありません。記録した内容はどこにも送られません。送る先のサーバーが、そもそも存在しないからです。"
+            "value": "アカウントも、メールアドレスも、位置情報も、広告用識別子もありません。記録した内容（断食、体重、メモ）はどこにも送られません。送る先のサーバーが、そもそも存在しないからです。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "계정도, 이메일 주소도, 위치 정보도, 광고 식별자도 없고, 앱 안에서 하는 행동을 추적하지도 않습니다. 기록한 내용은 어디로도 전송되지 않습니다. 보낼 서버 자체가 없기 때문입니다."
+            "value": "계정도, 이메일 주소도, 위치 정보도, 광고 식별자도 없습니다. 기록한 내용(단식, 체중, 메모)은 어디로도 전송되지 않습니다. 보낼 서버 자체가 없기 때문입니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет аккаунта, адреса почты, геопозиции, рекламного идентификатора и слежения за тем, что вы делаете в приложении. Ничего из того, что вы записываете, никуда не отправляется: у Sunfold нет сервера, на который можно было бы это отправить."
+            "value": "Нет аккаунта, адреса почты, геопозиции и рекламного идентификатора. Ничего из того, что вы записываете — голодание, вес, заметку, — никуда не отправляется: у Sunfold нет сервера, на который можно было бы это отправить."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Немає акаунта, адреси пошти, геопозиції, рекламного ідентифікатора та стеження за тим, що ви робите в застосунку. Ніщо з того, що ви записуєте, нікуди не надсилається: у Sunfold немає сервера, на який це можна було б надіслати."
+            "value": "Немає акаунта, адреси пошти, геопозиції та рекламного ідентифікатора. Ніщо з того, що ви записуєте — голодування, вагу, нотатку, — нікуди не надсилається: у Sunfold немає сервера, на який це можна було б надіслати."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有账户，没有电子邮件地址，没有位置信息，没有广告标识符，也不追踪你在 App 内的任何操作。你记录的内容不会被发送到任何地方，因为 Sunfold 根本没有可以发送的服务器。"
+            "value": "没有账户，没有电子邮件地址，没有位置信息，也没有广告标识符。你记录的内容（一次断食、一个体重、一条备注）不会被发送到任何地方，因为 Sunfold 根本没有可以发送的服务器。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "沒有帳號，沒有電子郵件地址，沒有位置資訊，沒有廣告識別碼，也不追蹤你在 App 內的任何操作。你記錄的內容不會被傳送到任何地方，因為 Sunfold 根本沒有可以傳送的伺服器。"
+            "value": "沒有帳號，沒有電子郵件地址，沒有位置資訊，也沒有廣告識別碼。你記錄的內容（一次斷食、一個體重、一則備註）不會被傳送到任何地方，因為 Sunfold 根本沒有可以傳送的伺服器。"
           }
         }
       }
@@ -19009,91 +19009,91 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold keeps everything on your device. No account, no server, no tracking."
+            "value": "Sunfold keeps what you record on your device. No account, no server of its own, no cross-app tracking."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold behält alles auf deinem Gerät. Kein Account, kein Server, kein Tracking."
+            "value": "Sunfold behält alles, was du erfasst, auf deinem Gerät. Kein Account, kein eigener Server, kein App-übergreifendes Tracking."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold garde tout sur votre appareil. Pas de compte, pas de serveur, pas de pistage."
+            "value": "Sunfold garde ce que vous enregistrez sur votre appareil. Pas de compte, pas de serveur propre, pas de pistage entre apps."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold guarda todo en tu dispositivo. Sin cuenta, sin servidor, sin rastreo."
+            "value": "Sunfold guarda lo que registras en tu dispositivo. Sin cuenta, sin servidor propio, sin rastreo entre apps."
           }
         },
         "es-ES": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold lo guarda todo en tu dispositivo. Sin cuenta, sin servidor, sin rastreo."
+            "value": "Sunfold guarda lo que registras en tu dispositivo. Sin cuenta, sin servidor propio, sin rastreo entre apps."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Sunfold guarda tudo no seu dispositivo. Sem conta, sem servidor, sem rastreamento."
+            "value": "O Sunfold guarda o que você registra no seu dispositivo. Sem conta, sem servidor próprio, sem rastreamento entre apps."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold tiene tutto sul tuo dispositivo. Nessun account, nessun server, nessun tracciamento."
+            "value": "Sunfold tiene ciò che registri sul tuo dispositivo. Nessun account, nessun server proprio, nessun tracciamento tra app."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold houdt alles op je apparaat. Geen account, geen server, geen tracking."
+            "value": "Sunfold houdt wat je vastlegt op je apparaat. Geen account, geen eigen server, geen tracking tussen apps."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold trzyma wszystko na twoim urządzeniu. Bez konta, bez serwera, bez śledzenia."
+            "value": "Sunfold trzyma to, co zapisujesz, na twoim urządzeniu. Bez konta, bez własnego serwera, bez śledzenia między aplikacjami."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfoldはすべてを端末の中に保ちます。アカウントなし、サーバーなし、トラッキングなし。"
+            "value": "Sunfoldは記録したものを端末の中に保ちます。アカウントなし、独自サーバーなし、アプリをまたぐトラッキングなし。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold는 모든 것을 기기 안에 둡니다. 계정 없음, 서버 없음, 추적 없음."
+            "value": "Sunfold는 기록한 내용을 기기 안에 둡니다. 계정 없음, 자체 서버 없음, 앱 간 추적 없음."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold хранит всё на вашем устройстве. Без аккаунта, без сервера, без слежки."
+            "value": "Sunfold хранит записанное вами на вашем устройстве. Без аккаунта, без своего сервера, без слежки между приложениями."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold зберігає все на вашому пристрої. Без акаунта, без сервера, без стеження."
+            "value": "Sunfold зберігає записане вами на вашому пристрої. Без акаунта, без власного сервера, без стеження між застосунками."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold 把一切都留在你的设备上。没有账户，没有服务器，没有追踪。"
+            "value": "Sunfold 把你记录的内容留在你的设备上。没有账户，没有自己的服务器，没有跨 App 追踪。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunfold 把一切都留在你的裝置上。沒有帳號，沒有伺服器，沒有追蹤。"
+            "value": "Sunfold 把你記錄的內容留在你的裝置上。沒有帳號，沒有自己的伺服器，沒有跨 App 追蹤。"
           }
         }
       }
